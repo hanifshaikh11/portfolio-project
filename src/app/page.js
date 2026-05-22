@@ -12,7 +12,7 @@ export default function Home() {
       <nav className="flex justify-between items-center px-8 md:px-20 py-6 bg-white/70 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
 
         <h1 className="text-2xl font-bold">
-          Hanif.
+          Hanif Shaikh
         </h1>
 
         <div className="hidden md:flex gap-8 text-gray-600">
@@ -20,6 +20,9 @@ export default function Home() {
           <a href="#skills" className="hover:text-black transition">Skills</a>
           <a href="#projects" className="hover:text-black transition">Projects</a>
           <a href="#contact" className="hover:text-black transition">Contact</a>
+          <a href="#experience" className="hover:text-black transition">Experience</a>
+
+
         </div>
 
       </nav>
@@ -252,6 +255,295 @@ export default function Home() {
             </div>
 
           ))}
+
+        </div>
+
+      </section>
+
+      {/* Experience */}
+      <section
+        id="experience"
+        className="px-8 md:px-20 py-28"
+      >
+
+        {/* Heading */}
+        <div className="mb-10">
+
+          <p className="text-blue-600 font-semibold uppercase tracking-[3px] mb-4">
+            Career Journey
+          </p>
+
+          <h2 className="text-5xl font-bold text-gray-900">
+            Work Experience
+          </h2>
+
+        </div>
+
+        {/* Timeline */}
+        <div className="relative border-l border-gray-300 ml-3 space-y-20">
+
+          {/* Item */}
+          <div className="relative pl-10">
+
+            <div className="absolute -left-[11px] top-2 w-5 h-5 bg-black rounded-full border-4 border-white"></div>
+
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+
+              <div>
+
+                <h3 className="text-2xl font-bold text-gray-900">
+                  PHP | Laravel Developer
+                </h3>
+
+                <p className="text-gray-500 mt-2">
+                  Varenya Maritime Services Pvt. Ltd. • Vadodara
+                </p>
+
+              </div>
+
+              <p className="text-sm text-gray-400">
+                Feb 2024 – Nov 2025
+              </p>
+
+            </div>
+
+            <ul className="mt-5 space-y-4 text-gray-600 leading-8 max-w-4xl">
+
+              <li>
+                • Handled development and enhancement of web applications using Laravel.
+              </li>
+
+              <li>
+                • Took end-to-end ownership of backend modules, from requirement analysis to deployment.
+              </li>
+
+              <li>
+                • Designed and implemented scalable RESTful APIs for internal systems and third-party integrations.
+              </li>
+
+              <li>
+                • Integrated third-party APIs including payment gateways and Google APIs.
+              </li>
+
+              <li>
+                • Performed code optimization and performance tuning to improve system reliability and response time.
+              </li>
+
+              <li>
+                • Monitored and resolved production issues ensuring high availability and minimal downtime.
+              </li>
+
+              <li>
+                • Managed live server environments including cPanel, Cron Jobs and deployment workflows.
+              </li>
+
+              <li>
+                • Handled local-to-live migrations, database updates and file management using FileZilla.
+              </li>
+
+              <li>
+                • Followed coding standards and security best practices to maintain code quality.
+              </li>
+
+              <li>
+                • Collaborated closely with QA, product and design teams for smooth releases.
+              </li>
+
+              <li>
+                • Mentored junior developers on debugging, Git workflows and coding standards.
+              </li>
+
+              <li>
+                • Worked independently while leading tasks within fast-paced cross-functional teams.
+              </li>
+
+            </ul>
+
+          </div>
+
+          {/* Item */}
+          <div className="relative pl-10">
+
+            <div className="absolute -left-[11px] top-2 w-5 h-5 bg-black rounded-full border-4 border-white"></div>
+
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+
+              <div>
+
+                <h3 className="text-2xl font-bold text-gray-900">
+                  PHP | CodeIgniter | Laravel | Yii2 Developer
+                </h3>
+
+                <p className="text-gray-500 mt-2">
+                  Redspark Technologies • Vadodara
+                </p>
+
+              </div>
+
+              <p className="text-sm text-gray-400">
+                Feb 2022 – Jan 2024
+              </p>
+
+            </div>
+
+            <ul className="mt-6 space-y-4 text-gray-600 leading-8 max-w-4xl">
+
+              <li>
+                • Worked on live client and product-based projects using CodeIgniter, Laravel and Yii2.
+              </li>
+
+              <li>
+                • Designed and developed RESTful APIs and backend workflows for web and mobile applications.
+              </li>
+
+              <li>
+                • Implemented business logic and role-based access control systems.
+              </li>
+
+              <li>
+                • Integrated third-party APIs including payment gateways and Google APIs.
+              </li>
+
+              <li>
+                • Built responsive UI components using HTML, CSS, JavaScript and jQuery.
+              </li>
+
+              <li>
+                • Optimized MySQL queries to improve application performance and reliability.
+              </li>
+
+              <li>
+                • Performed API testing and debugging using Postman.
+              </li>
+
+              <li>
+                • Handled client communication including meetings, issue discussions and progress updates.
+              </li>
+
+              <li>
+                • Managed live server operations including cPanel, Cron Jobs and FileZilla deployments.
+              </li>
+
+              <li>
+                • Resolved QA and production issues in collaboration with cross-functional teams.
+              </li>
+
+              <li>
+                • Followed Git-based version control and branch management in Agile workflows.
+              </li>
+
+            </ul>
+
+          </div>
+
+          {/* Item */}
+          <div className="relative pl-10">
+
+            <div className="absolute -left-[11px] top-2 w-5 h-5 bg-black rounded-full border-4 border-white"></div>
+
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+
+              <div>
+
+                <h3 className="text-2xl font-bold text-gray-900">
+                  Technical Screener
+                </h3>
+
+                <p className="text-gray-500 mt-2">
+                  ALOIS Staffing • Vadodara
+                </p>
+
+              </div>
+
+              <p className="text-sm text-gray-400">
+                Oct 2021 – Jan 2022
+              </p>
+
+            </div>
+
+             <ul className="mt-6 space-y-4 text-gray-600 leading-8 max-w-4xl">
+
+              <li>
+                • Conducted technical screening interviews for PHP and web development candidates
+              </li>
+
+              <li>
+                • Reviewed coding skills, logical thinking, and problem-solving abilities
+              </li>
+
+              <li>
+                • Coordinated with HR and hiring teams to share technical feedback and recommendations
+              </li>
+
+              <li>
+                • Assisted in shortlisting candidates based on project and role requirements
+              </li>
+            </ul>
+
+          </div>
+
+          {/* Item */}
+          <div className="relative pl-10">
+
+            <div className="absolute -left-[11px] top-2 w-5 h-5 bg-black rounded-full border-4 border-white"></div>
+
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+
+              <div>
+
+                <h3 className="text-2xl font-bold text-gray-900">
+                  PHP | Laravel | Yii2 Developer
+                </h3>
+
+                <p className="text-gray-500 mt-2">
+                  Royalsoft Solutions • Vadodara
+                </p>
+
+              </div>
+
+              <p className="text-sm text-gray-400">
+                June 2021 – Sept 2021
+              </p>
+
+            </div>
+
+            <ul className="mt-6 space-y-4 text-gray-600 leading-8 max-w-4xl">
+
+              <li>
+                • Worked on in-house ERP product development using Laravel and Yii2 frameworks
+              </li>
+
+              <li>
+                • Followed a Git branch-based development workflow(feature branches, bug-fix branches, and merges)
+              </li>
+
+              <li>
+                • Contributed to backend module development including CRUD operations and REST APIs
+              </li>
+
+              <li>
+                • Assisted in implementing business logic and database schema design
+              </li>
+
+              <li>
+                • Performed bug fixing, debugging, and performance improvements
+              </li>
+
+              <li>
+                • Coordinated with QA team to resolve issues and validate fixes
+              </li>
+
+              <li>
+                • Supported deployment and post-deployment activities
+              </li>
+
+              <li>
+                • Maintained proper code documentation and version control standards
+              </li>
+
+            </ul>
+
+          </div>
 
         </div>
 
